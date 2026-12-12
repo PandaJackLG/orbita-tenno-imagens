@@ -1373,6 +1373,12 @@
   "publicado_bytes": 63908,
   "sha256": "46bd7370b7fb62007452d18c7f52b08af2238925489b1750c299e7fe5dd4ac43"
  },
+ "ceres-6hpxhxy6.webp": {
+  "arquivo": "ceres-6hpxhxy6.webp",
+  "origem_bytes": 38682,
+  "publicado_bytes": 32362,
+  "sha256": "179547e7a4cf22d0d293785d0419a9e90932e028fe5bcb919c065f4296db7907"
+ },
  "certus-brace-s496nvc7.webp": {
   "arquivo": "certus-brace-s496nvc7.webp",
   "origem_bytes": 41228,
@@ -1420,6 +1426,12 @@
   "origem_bytes": 30766,
   "publicado_bytes": 29960,
   "sha256": "b98469a6d952afb11ba9cdf854331235051e19aa5f6e9c9c405357e2a7dd2f31"
+ },
+ "cinematica-abertura-clara-15gz9hnw.jpg": {
+  "arquivo": "cinematica-abertura-clara-15gz9hnw.webp",
+  "origem_bytes": 60874,
+  "publicado_bytes": 27460,
+  "sha256": "0a560d0bf43120fc1d2db586a9f50d5eac9890fcad58403bc3ebb45adcb9612d"
  },
  "cinematica-abertura-fg27k7ex.jpg": {
   "arquivo": "cinematica-abertura-fg27k7ex.webp",
@@ -2135,6 +2147,12 @@
   "publicado_bytes": 22184,
   "sha256": "ca702266044df7619ec695a79462d3853286e45d8e8ef3f333a42c0a710f1084"
  },
+ "earth-h8am8kyj.webp": {
+  "arquivo": "earth-h8am8kyj.webp",
+  "origem_bytes": 27186,
+  "publicado_bytes": 22962,
+  "sha256": "f113c2f66259ae6303898504c62c40b8dad60461ef108a81ab5e188994d75cd0"
+ },
  "echowinder-a000qa1p.png": {
   "arquivo": "echowinder-a000qa1p.webp",
   "origem_bytes": 31252,
@@ -2255,11 +2273,23 @@
   "publicado_bytes": 17016,
   "sha256": "180f54b73bfd2845782fb153d6ef3d6797125d4defa6270383e73d83bb6faab0"
  },
+ "eris-g4fvq45m.webp": {
+  "arquivo": "eris-g4fvq45m.webp",
+  "origem_bytes": 6892,
+  "publicado_bytes": 5608,
+  "sha256": "ec2287d771277a57a468af5317ab76d78939884adad9143fcf46637da7932f28"
+ },
  "espiral-thrax-r415z7jp.jpg": {
   "arquivo": "espiral-thrax-r415z7jp.webp",
   "origem_bytes": 414214,
   "publicado_bytes": 48704,
   "sha256": "fdfabfefb5218f19e1eb543a8f6bbf9fee7655c48632148762c86e5f44ca3f7d"
+ },
+ "europa-dwf4be28.webp": {
+  "arquivo": "europa-dwf4be28.webp",
+  "origem_bytes": 11394,
+  "publicado_bytes": 8916,
+  "sha256": "9d018ca79462d9aac79097a367d5e7e96994f9715720782be226a8b7e5d00803"
  },
  "exard-scaffold-nmmjtr68.webp": {
   "arquivo": "exard-scaffold-nmmjtr68.webp",
@@ -3791,6 +3821,12 @@
   "publicado_bytes": 53056,
   "sha256": "229faee325d788678e65bd766233f306fc95208a682c961cbf0cdad9629a66a8"
  },
+ "jupiter-5vzqthr2.webp": {
+  "arquivo": "jupiter-5vzqthr2.webp",
+  "origem_bytes": 14312,
+  "publicado_bytes": 11676,
+  "sha256": "d9e0b6015ced05c4940930ead1d984d5f3013e70ad1ee2e0786df8bee8ff98cf"
+ },
  "juttni-brace-nb8z40j0.webp": {
   "arquivo": "juttni-brace-nb8z40j0.webp",
   "origem_bytes": 47876,
@@ -4630,6 +4666,12 @@
   "origem_bytes": 13528,
   "publicado_bytes": 2608,
   "sha256": "b34cc1f4b441848ac3f3c9021ee79ac8d16b61ddaeec45da25099dfe00d3ccfc"
+ },
+ "loja-corpus-culto-fundo-076m7srw.webp": {
+  "arquivo": "loja-corpus-culto-fundo-076m7srw.webp",
+  "origem_bytes": 44130,
+  "publicado_bytes": 40348,
+  "sha256": "395f67089ee4ccf1a9fd0ee21d4a331fb501c485c648e6f2c5679638a3c20475"
  },
  "loja-covert-bond-companion-qrg2rf92.png": {
   "arquivo": "loja-covert-bond-companion-qrg2rf92.webp",
@@ -6401,6 +6443,12 @@
   "publicado_bytes": 3784,
   "sha256": "bc0863f6de0d7c23ce42bde0a81c4a3d0b591eae5a6f5bff10ae0ade9a79eea7"
  },
+ "loja-prime-access-kullervo-fundo-1cwmkgfp.webp": {
+  "arquivo": "loja-prime-access-kullervo-fundo-1cwmkgfp.webp",
+  "origem_bytes": 53374,
+  "publicado_bytes": 40576,
+  "sha256": "0c1956f5cb42b2160bb20137211ecd4cf3f1ddbb5621c3a82bc5cec2a3b282ca"
+ },
  "loja-processed-fass-residue-nbs57zbx.png": {
   "arquivo": "loja-processed-fass-residue-nbs57zbx.webp",
   "origem_bytes": 24055,
@@ -6544,6 +6592,12 @@
   "origem_bytes": 22708,
   "publicado_bytes": 2386,
   "sha256": "524489569222cc242eed5c92d82ffbcf3e9618e189729e087b2e3fb13d7a1a12"
+ },
+ "loja-ressurgencia-prime-fundo-aga7y9er.webp": {
+  "arquivo": "loja-ressurgencia-prime-fundo-aga7y9er.webp",
+  "origem_bytes": 60978,
+  "publicado_bytes": 55522,
+  "sha256": "a661baa4e141f2e0ea235c24d7b498a51e0cada6ae894edf3d61a2b1109474a5"
  },
  "loja-restorative-bond-companion-qysve8kh.png": {
   "arquivo": "loja-restorative-bond-companion-qysve8kh.webp",
@@ -8621,6 +8675,12 @@
   "publicado_bytes": 70906,
   "sha256": "e5e5f59e889d6b6922f8233339caf646b901c31620aea1c1a263b55c56bb2682"
  },
+ "mars-v2xrpxeh.webp": {
+  "arquivo": "mars-v2xrpxeh.webp",
+  "origem_bytes": 12034,
+  "publicado_bytes": 8726,
+  "sha256": "23bade8c9123cc65963c26093495f65001745e223e35158b92ca5a075eb749df"
+ },
  "matriz-animus-4zhdgat6.jpg": {
   "arquivo": "matriz-animus-4zhdgat6.webp",
   "origem_bytes": 49311,
@@ -8674,6 +8734,18 @@
   "origem_bytes": 143029,
   "publicado_bytes": 25612,
   "sha256": "4524383b35d5a0d0f9fb4e35680472077c27b23b1583c76b0c4753bad7be1295"
+ },
+ "mercado-troca-jogadores-fundo-dsa25xm2.webp": {
+  "arquivo": "mercado-troca-jogadores-fundo-dsa25xm2.webp",
+  "origem_bytes": 51834,
+  "publicado_bytes": 33358,
+  "sha256": "51e50f666f2ddbfd1345a7403988dc07503d22dbf40a9cde4b3c955ed2d3840a"
+ },
+ "mercury-97f1y27y.webp": {
+  "arquivo": "mercury-97f1y27y.webp",
+  "origem_bytes": 40166,
+  "publicado_bytes": 34412,
+  "sha256": "4a62c822d03bf8049574e94dfd59b75f35cd1597b039f9fdf1333dde8c1286b7"
  },
  "mewan-oficial-ytv3mbg3.png": {
   "arquivo": "mewan-oficial-ytv3mbg3.webp",
@@ -13007,6 +13079,18 @@
   "publicado_bytes": 26498,
   "sha256": "486eeac1f5e2c9866aa8807d46fe9a5285d57083b9094f1ecb4806c4d3ace0f5"
  },
+ "muse-lotus-36nr89b9.gif": {
+  "arquivo": "muse-lotus-36nr89b9.gif",
+  "origem_bytes": 799906,
+  "publicado_bytes": 799906,
+  "sha256": "ebacfce8e6da4c4c3b905a0d1ff6a16ee9fe7ec95bf07d4922c7fe6d7ed889b1"
+ },
+ "muse-lotus-hero-21151jv9.gif": {
+  "arquivo": "muse-lotus-hero-21151jv9.gif",
+  "origem_bytes": 2131897,
+  "publicado_bytes": 2131897,
+  "sha256": "0a1ab4e16c3f960a4b901bbdbb21a328f1037dafe6856c6dbb040b3920f7c6a2"
+ },
  "myxostomata-n73ktpse.png": {
   "arquivo": "myxostomata-n73ktpse.webp",
   "origem_bytes": 30187,
@@ -13024,6 +13108,12 @@
   "origem_bytes": 34150,
   "publicado_bytes": 20828,
   "sha256": "b5aa6ba3c2f1eedd6bd264c2200f84db5f1ead73e09b3c52d66f5a460bd5e21e"
+ },
+ "neptune-w51bv31s.webp": {
+  "arquivo": "neptune-w51bv31s.webp",
+  "origem_bytes": 5510,
+  "publicado_bytes": 4662,
+  "sha256": "f9f03ceac5297a58771840d8959cc4b22b0431ae2c3ad35bd0866a76d9b8648c"
  },
  "netra-dourada-yeshsxee.webp": {
   "arquivo": "netra-dourada-yeshsxee.webp",
@@ -13517,6 +13607,12 @@
   "publicado_bytes": 21160,
   "sha256": "d7cdbccdc783bbd2cb55617f4804bdc2fdd19650c3aa93a5b0dff3d1a13aefa5"
  },
+ "phobos-2regdcjc.webp": {
+  "arquivo": "phobos-2regdcjc.webp",
+  "origem_bytes": 33464,
+  "publicado_bytes": 28458,
+  "sha256": "60a89231a48225b834adfdd555b19b59d7ae41a1f7690fee891ad9d6f10703cc"
+ },
  "plaga-brace-x8h8wggm.webp": {
   "arquivo": "plaga-brace-x8h8wggm.webp",
   "origem_bytes": 47904,
@@ -13696,6 +13792,12 @@
   "origem_bytes": 68520,
   "publicado_bytes": 30612,
   "sha256": "11e2880a4204fee40950a5a531902bf4e661d485b63a880a8832c0d2f6275ed7"
+ },
+ "pluto-d6vh4dmc.webp": {
+  "arquivo": "pluto-d6vh4dmc.webp",
+  "origem_bytes": 10312,
+  "publicado_bytes": 8000,
+  "sha256": "216430c5798129ea0f9f085c4e6d43ec3de87b6bd9b75d6d74e187914a4a09a9"
  },
  "polarize-nr3c09xh.png": {
   "arquivo": "polarize-nr3c09xh.webp",
@@ -16295,6 +16397,12 @@
   "publicado_bytes": 7598,
   "sha256": "382b65e8afee565e22b2519c5a368a2fa97df86b47b8e2df8b68b62de7cf3185"
  },
+ "riven-velado-zf8bfdd8.webp": {
+  "arquivo": "riven-velado-zf8bfdd8.webp",
+  "origem_bytes": 46118,
+  "publicado_bytes": 25648,
+  "sha256": "400f26a9c056da9d6127bea822ab24132c18b57bb750210029d00f8808b633e1"
+ },
  "roathe-d9vcxewh.jpg": {
   "arquivo": "roathe-d9vcxewh.webp",
   "origem_bytes": 590847,
@@ -16336,6 +16444,12 @@
   "origem_bytes": 29127,
   "publicado_bytes": 22452,
   "sha256": "5ac9f580e2e8af1f3bf65f1eecaed2523ec43a45c2ef544e631398ab170943d5"
+ },
+ "saturn-dqgg7nec.webp": {
+  "arquivo": "saturn-dqgg7nec.webp",
+  "origem_bytes": 5550,
+  "publicado_bytes": 4942,
+  "sha256": "ee823e38dc1bdfaea878dae1194aeafe48eabdcb6168d280a4c47d8f4dc5f8ab"
  },
  "scars-of-arbitration-sigil-zry54yfz.png": {
   "arquivo": "scars-of-arbitration-sigil-zry54yfz.webp",
@@ -16390,6 +16504,12 @@
   "origem_bytes": 5908,
   "publicado_bytes": 2624,
   "sha256": "b163814ae6b093beaafce53a5086a38dce4cb84b3d55f61642acb2022e7476ea"
+ },
+ "sedna-1ff6bb19.webp": {
+  "arquivo": "sedna-1ff6bb19.webp",
+  "origem_bytes": 9546,
+  "publicado_bytes": 7336,
+  "sha256": "86028036c80be91c874f5714b3f2749941e0d67e98fc1951d5c642e1de6cdd5c"
  },
  "segmento-coalescente-pbdg149k.png": {
   "arquivo": "segmento-coalescente-pbdg149k.webp",
@@ -16907,6 +17027,12 @@
   "publicado_bytes": 42054,
   "sha256": "9f30a2e759552aa6beb1ca3158dbfed12e52329549a861a72fea024c6fc4fea9"
  },
+ "uranus-s6av87q6.webp": {
+  "arquivo": "uranus-s6av87q6.webp",
+  "origem_bytes": 6466,
+  "publicado_bytes": 5246,
+  "sha256": "02315f83eb763e7a1fc4d8312a52f503137735420bece3338dd150a8fba5eca2"
+ },
  "vapos-bioengineer-qs49mscp.webp": {
   "arquivo": "vapos-bioengineer-qs49mscp.webp",
   "origem_bytes": 16978,
@@ -16936,6 +17062,12 @@
   "origem_bytes": 346384,
   "publicado_bytes": 35140,
   "sha256": "a0ed9f258250804467090fa1340e849dd911f861e7355ff3d6bed9caefa5bc3c"
+ },
+ "venus-ycjds983.webp": {
+  "arquivo": "venus-ycjds983.webp",
+  "origem_bytes": 19374,
+  "publicado_bytes": 16194,
+  "sha256": "2465838488e83fd57178863833432566bb776c4a2dc06585dcd8afc3ea4fd68d"
  },
  "vermisplicer-oficial-1q69gbbs.png": {
   "arquivo": "vermisplicer-oficial-1q69gbbs.webp",
@@ -16978,6 +17110,12 @@
   "origem_bytes": 123718,
   "publicado_bytes": 85976,
   "sha256": "3b0a8a17f2669f80907f8fbeac8533120180c2f4fb79e564c49a5e7e35ad5562"
+ },
+ "void-0x3zzys0.webp": {
+  "arquivo": "void-0x3zzys0.webp",
+  "origem_bytes": 13108,
+  "publicado_bytes": 10966,
+  "sha256": "4952c0f5c583c7e3979beb1a4994f6176ad28a8d0aa9e2370b59745106f45023"
  },
  "void-cascade-2xfm19tv.jpg": {
   "arquivo": "void-cascade-2xfm19tv.webp",
