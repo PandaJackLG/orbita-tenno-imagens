@@ -1421,6 +1421,12 @@
   "publicado_bytes": 29960,
   "sha256": "b98469a6d952afb11ba9cdf854331235051e19aa5f6e9c9c405357e2a7dd2f31"
  },
+ "cinematica-abertura-fg27k7ex.jpg": {
+  "arquivo": "cinematica-abertura-fg27k7ex.webp",
+  "origem_bytes": 48672,
+  "publicado_bytes": 16982,
+  "sha256": "b9f91d6aae3324f82866df5bccf891323bfaecfd7f95db402accd6c8f93ab63c"
+ },
  "circuito-duviri-9h5m22z9.jpg": {
   "arquivo": "circuito-duviri-9h5m22z9.webp",
   "origem_bytes": 340324,
@@ -2644,6 +2650,12 @@
   "origem_bytes": 70087,
   "publicado_bytes": 27504,
   "sha256": "e93fcc40dc6cfdab819737c7bd64b55a847bcfe63043771db351789fda3474ff"
+ },
+ "gloss-starchart-142x0xdv.jpg": {
+  "arquivo": "gloss-starchart-142x0xdv.webp",
+  "origem_bytes": 22371,
+  "publicado_bytes": 10926,
+  "sha256": "a20508dc3dc306c5b90bf3e89f895d5ba232a7eaf6810cfdd878c7030219300e"
  },
  "gloss-taxon-4833cgee.png": {
   "arquivo": "gloss-taxon-4833cgee.webp",
@@ -8560,6 +8572,18 @@
   "origem_bytes": 26734,
   "publicado_bytes": 18368,
   "sha256": "6e023dfa63d248907fcf67b9d209b37c592a1948df0449bda16086e3d2b10b99"
+ },
+ "lotus-bebe-sentient-pshnhpd1.webp": {
+  "arquivo": "lotus-bebe-sentient-pshnhpd1.webp",
+  "origem_bytes": 667572,
+  "publicado_bytes": 107972,
+  "sha256": "0370d372d0d890f8910bcd6a52c51b699ddf1018051e16134ebe7c2cd52ed589"
+ },
+ "lotus-icone-v92yzffn.png": {
+  "arquivo": "lotus-icone-v92yzffn.webp",
+  "origem_bytes": 24418,
+  "publicado_bytes": 13648,
+  "sha256": "3069d9d8ee9843e807e24f47c7e018a681ec7f5b2f8cbb5ff606eb73312ca9f9"
  },
  "lunaro-arena-ek40vn1g.png": {
   "arquivo": "lunaro-arena-ek40vn1g.webp",
