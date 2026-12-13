@@ -1871,6 +1871,12 @@
   "publicado_bytes": 12330,
   "sha256": "edd2e98c434f7c23597189a6a9463bce4f5f29d396d563f88117ce641241e701"
  },
+ "corpus-kaution-jogo-f5z3d5ea.webp": {
+  "arquivo": "corpus-kaution-jogo-f5z3d5ea.webp",
+  "origem_bytes": 21626,
+  "publicado_bytes": 16012,
+  "sha256": "be134cf69472be953741d84d4c654e9cdeff2b88f1b8417d6080ae8067ff7561"
+ },
  "corrompidos-lancer-22y83v6z.png": {
   "arquivo": "corrompidos-lancer-22y83v6z.webp",
   "origem_bytes": 370776,
@@ -2734,6 +2740,12 @@
   "origem_bytes": 96192,
   "publicado_bytes": 13304,
   "sha256": "c2a78afa794fcaa21e3248eb33a489f9643954bd6c3cfd466b472051fa812c43"
+ },
+ "grineer-escrita-jogo-09gq6wvw.webp": {
+  "arquivo": "grineer-escrita-jogo-09gq6wvw.webp",
+  "origem_bytes": 12622,
+  "publicado_bytes": 9228,
+  "sha256": "0d784a81e8759f96011dd437a8114009d0ccb1ca6219025ae9e3f0eeef5b6bcb"
  },
  "grustrag-three-0867847j.jpg": {
   "arquivo": "grustrag-three-0867847j.webp",
@@ -17056,6 +17068,18 @@
   "origem_bytes": 11477,
   "publicado_bytes": 11477,
   "sha256": "4ecd234af8e65c160703a9a2d95fe1d731dd0afef6574517507730073b21b077"
+ },
+ "tennobet-cifra-oficial-qt04by98.webp": {
+  "arquivo": "tennobet-cifra-oficial-qt04by98.webp",
+  "origem_bytes": 33648,
+  "publicado_bytes": 27500,
+  "sha256": "dfef1621579ce721021cc39f3e92173c0098098a9740e4b3244c84de94f11268"
+ },
+ "tennobet-exemplos-oficiais-fr1wqkqq.webp": {
+  "arquivo": "tennobet-exemplos-oficiais-fr1wqkqq.webp",
+  "origem_bytes": 45818,
+  "publicado_bytes": 38714,
+  "sha256": "9c818e6075dd25162b3d9de40ddf4497d44f28e59610c13c0ad0198a1bd01242"
  },
  "teshin-caverna-qqm1fxb8.jpg": {
   "arquivo": "teshin-caverna-qqm1fxb8.webp",
