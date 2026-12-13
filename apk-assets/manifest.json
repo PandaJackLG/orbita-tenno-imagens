@@ -239,6 +239,12 @@
   "publicado_bytes": 6554,
   "sha256": "c1779a179ddd4efff0b3f5d84981919b4004fb74931634db8f045c7ed7b77218"
  },
+ "amir-beckett-oficial-xbfe69ej.jpg": {
+  "arquivo": "amir-beckett-oficial-xbfe69ej.webp",
+  "origem_bytes": 73677,
+  "publicado_bytes": 27808,
+  "sha256": "25aa9da11ed627e8435c35fc1913ce9531168555e9489c1710a461f634d8b77d"
+ },
  "amir-beckett-zwzd65sd.jpg": {
   "arquivo": "amir-beckett-zwzd65sd.webp",
   "origem_bytes": 767960,
@@ -286,6 +292,12 @@
   "origem_bytes": 700895,
   "publicado_bytes": 114940,
   "sha256": "66e19a6942c8d894b36b8f16531cfbe99fdd1139b3c49328922bcf7bcf5cdff3"
+ },
+ "aoi-morohoshi-oficial-12aaz3en.jpg": {
+  "arquivo": "aoi-morohoshi-oficial-12aaz3en.webp",
+  "origem_bytes": 62923,
+  "publicado_bytes": 23906,
+  "sha256": "5f527a8a7e9fecc48920d4d2cf28327da14b1f7c724ae208761f1bda0e81de71"
  },
  "aquapulmo-5m7d9ez6.png": {
   "arquivo": "aquapulmo-5m7d9ez6.webp",
@@ -1012,6 +1024,12 @@
   "origem_bytes": 606663,
   "publicado_bytes": 93162,
   "sha256": "044d35e6e1a94ad9855df20c19e3d7ce48a20bc5e39cdb6ed4134868b39db222"
+ },
+ "arthur-nightingale-oficial-stpeqb8t.jpg": {
+  "arquivo": "arthur-nightingale-oficial-stpeqb8t.webp",
+  "origem_bytes": 66620,
+  "publicado_bytes": 24758,
+  "sha256": "fd136739a31acf53049ecc406b36847fb66c2a058b6612ff51c8fd46ca08b82f"
  },
  "arum-spinosa-oficial-ppvwb1j5.png": {
   "arquivo": "arum-spinosa-oficial-ppvwb1j5.webp",
@@ -2254,6 +2272,12 @@
   "origem_bytes": 507926,
   "publicado_bytes": 70348,
   "sha256": "599dacb3d8ba5645e4db3b371d8745c1b666d764875b8f185e5ae958e6554d7a"
+ },
+ "eleanor-nightingale-oficial-9jp33tz0.jpg": {
+  "arquivo": "eleanor-nightingale-oficial-9jp33tz0.webp",
+  "origem_bytes": 48382,
+  "publicado_bytes": 16332,
+  "sha256": "246091bd43352dccc1c864963ec1df6308254c871e51443b6f7cc1ddd1ed6e01"
  },
  "elemental-vice-xqa83txj.webp": {
   "arquivo": "elemental-vice-xqa83txj.webp",
@@ -3995,6 +4019,12 @@
   "publicado_bytes": 46892,
   "sha256": "cfe59125b757365a51eeb248506514f8328b2669884ae5f12753a9e829186be4"
  },
+ "la-cathedrale-oficial-5sz1vqrg.jpg": {
+  "arquivo": "la-cathedrale-oficial-5sz1vqrg.webp",
+  "origem_bytes": 227567,
+  "publicado_bytes": 48040,
+  "sha256": "80349915c2958d194171e39e3fca78b821a50ba11745117891851a1e5b788744"
+ },
  "lab-bio-3c6h4kb9.jpg": {
   "arquivo": "lab-bio-3c6h4kb9.webp",
   "origem_bytes": 118018,
@@ -4066,6 +4096,12 @@
   "origem_bytes": 651923,
   "publicado_bytes": 101492,
   "sha256": "87068ec82d33992e75ef81707c8743519462fbe70d646e4b756893cb77b1411d"
+ },
+ "lettie-garcia-oficial-evekjcns.jpg": {
+  "arquivo": "lettie-garcia-oficial-evekjcns.webp",
+  "origem_bytes": 61393,
+  "publicado_bytes": 23214,
+  "sha256": "23acc8a261f599f99cbd077eb5e0bea917d2526e77e13a1f08bf0c186e97fc0b"
  },
  "lex-70ccaf48.png": {
   "arquivo": "lex-70ccaf48.webp",
@@ -8669,6 +8705,12 @@
   "publicado_bytes": 74196,
   "sha256": "b9cb9f95c509910ffa5b352cf67e235e05c1dd346938bbe2424d87812dd10dba"
  },
+ "lyon-allard-oficial-19bnz1y5.jpg": {
+  "arquivo": "lyon-allard-oficial-19bnz1y5.webp",
+  "origem_bytes": 154443,
+  "publicado_bytes": 58636,
+  "sha256": "3ce4bf44be3eb03bf9807ceba79783dc1d2b29091cf70115fa16ad2dd0feb762"
+ },
  "mag-thumb-c38f11xq.png": {
   "arquivo": "mag-thumb-c38f11xq.webp",
   "origem_bytes": 65821,
@@ -8686,6 +8728,12 @@
   "origem_bytes": 511097,
   "publicado_bytes": 70906,
   "sha256": "e5e5f59e889d6b6922f8233339caf646b901c31620aea1c1a263b55c56bb2682"
+ },
+ "marie-leroux-oficial-psx06h9r.jpg": {
+  "arquivo": "marie-leroux-oficial-psx06h9r.webp",
+  "origem_bytes": 158502,
+  "publicado_bytes": 57542,
+  "sha256": "8b5c0de5dfb2d51d6bb7da65aa82c2d697328f5e4730dbc3d9ff6e21746763a6"
  },
  "mars-v2xrpxeh.webp": {
   "arquivo": "mars-v2xrpxeh.webp",
@@ -13865,6 +13913,12 @@
   "publicado_bytes": 85668,
   "sha256": "0311d422b20ea58881414041761e7f1f0ae30eca6c4cabac49570675dc2723a3"
  },
+ "quincy-isaacs-oficial-x7bfj15q.jpg": {
+  "arquivo": "quincy-isaacs-oficial-x7bfj15q.webp",
+  "origem_bytes": 83146,
+  "publicado_bytes": 31874,
+  "sha256": "fe59b1b41932f3ff626bb6d59c62f88fc74f3d346cc0bd22d1c43f5140da79e2"
+ },
  "r00f10bf4efb6-vqpkk0yn.png": {
   "arquivo": "r00f10bf4efb6-vqpkk0yn.webp",
   "origem_bytes": 60358,
@@ -16427,6 +16481,12 @@
   "publicado_bytes": 61894,
   "sha256": "0936e7eb6df42282825e9d6f4385b5c2d36b41508e50417b9f07fb6299ccd493"
  },
+ "roathe-oficial-v9a4j0b9.jpg": {
+  "arquivo": "roathe-oficial-v9a4j0b9.webp",
+  "origem_bytes": 207853,
+  "publicado_bytes": 89718,
+  "sha256": "d75bd86bb037045ad86b82283e79ac92a76ab4f0a81e9b5809b396b9c2cabf6a"
+ },
  "ropalolyst-oficial-rg9zjgzm.webp": {
   "arquivo": "ropalolyst-oficial-rg9zjgzm.webp",
   "origem_bytes": 24800,
@@ -16870,6 +16930,12 @@
   "origem_bytes": 339280,
   "publicado_bytes": 39320,
   "sha256": "b579f209e787960d781a43be6b530e9476210675697b8ec80b4c41651e6d3a5e"
+ },
+ "steel-path-oficial-jsbggysv.jpg": {
+  "arquivo": "steel-path-oficial-jsbggysv.webp",
+  "origem_bytes": 181603,
+  "publicado_bytes": 39144,
+  "sha256": "da5d83c655c1da196fe96c64d8b5c3203c6b11572885858e12ca9a1b8d8eb16e"
  },
  "submeower-decoration-jzmcjw8j.png": {
   "arquivo": "submeower-decoration-jzmcjw8j.webp",
